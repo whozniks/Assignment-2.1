@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="form.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h2> Register</h2>
+    </div>
+
+    <form id="registerForm">
+
+        <div class="row">
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="First Name" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Last Name" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <i class="fa-solid fa-user-tag"></i>
+                <input type="text" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" placeholder="Phone Number" required>
+            </div>
+        </div>
+
+        <div class="input-group full">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Your E-Mail Address" required>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <i class="fa-solid fa-venus-mars"></i>
+                <select required>
+                    <option value="">Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-calendar-days"></i>
+                <input type="text" placeholder="Date Of Birth : DD/MM/YY" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <i class="fa-solid fa-flag"></i>
+                <select required>
+                    <option value="">Country</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                    <option>India</option>
+                    <option>philippines</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-building"></i>
+                <input type="text" placeholder="Your Company's Name">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <i class="fa-solid fa-house"></i>
+                <textarea placeholder="Home Address"></textarea>
+            </div>
+            <div class="input-group">
+                <i class="fa-solid fa-briefcase"></i>
+                <textarea placeholder="Office Address"></textarea>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="input-group password-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Password" required>
+                <span class="toggle-password" onclick="togglePassword('password', this)"> </span>
+            </div>
+            <div class="input-group password-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                <span class="toggle-password" onclick="togglePassword('confirmPassword', this)"></span>
+            </div>
+        </div>
+
+        <div class="checkbox-group">
+            <label>
+                <i class="fa-solid fa-file-contract"></i>
+                <input type="checkbox" required> I agree with the terms & conditions.
+            </label>
+            <label>
+                <i class="fa-solid fa-bell"></i>
+                <input type="checkbox"> Receive best offers and updates.
+            </label>
+        </div>
+
+        <button type="submit" class="btn"> Register </button>
+
+        <p class="login-text">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Already have an account? <a href="#">Login</a>
+        </p>
+
+    </form>
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>

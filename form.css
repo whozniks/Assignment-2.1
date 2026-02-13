@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+}
+
+.container {
+    width: 800px;
+    margin: 30px auto;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+}
+
+.header {
+    background: #3f7de8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+form {
+    padding: 20px 40px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    flex: 1;
+    position: relative;
+}
+
+.input-group.full {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.input-group i {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    color: #888;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 10px 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.password-group .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    cursor: pointer;
+    color: #888;
+}
+
+.checkbox-group {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkbox-group i {
+    margin-right: 8px;
+    color: #3f7de8;
+}
+
+.btn {
+    background: #3f7de8;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 200px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #2f66c8;
+}
+
+.login-text {
+    text-align: center;
+    color: #777;
+}
+
+.login-text a {
+    color: #3f7de8;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+}
